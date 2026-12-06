@@ -1,0 +1,2 @@
+# Python 3.10+ 표준 라이브러리 기반 실행
+# 선택: 로컬 transformers/gradio 환경에서 실행 시 아래 패키지 활용 가능
