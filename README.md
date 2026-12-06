@@ -5,7 +5,7 @@
 
 ## 2. 데모 및 실행 예시
 * 터미널 실행 결과 스크린샷:
-![터미널 실행 결과 스크린샷](data/demo_result.png)
+![터미널 실행 결과](data/demo_result.png)
 
 ## 3. 사용한 패키지 및 버전
 Python 3.10+ 표준 라이브러리를 기반으로 동작하며, 선택적으로 HuggingFace 임베딩 모델(`jhgan/ko-sroberta-multitask`) 라우터를 연동합니다. 별도 외부 패키지 설치 없이 실행 가능하며, 로컬 `transformers` / `gradio` 환경 사용 시 해당 패키지를 활용할 수 있습니다.
