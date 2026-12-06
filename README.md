@@ -13,6 +13,6 @@ Python 3.10+ 표준 라이브러리를 기반으로 동작하며, 선택적으�
 
 ## 4. 실행 방법
 ```bash
-git clone <내_깃허브_저장소_주소>
+git clone <https://github.com/Mmisdnfuja/fire-law-bot.git>
 cd fire-law-bot
 python app.py
