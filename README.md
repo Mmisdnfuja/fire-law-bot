@@ -12,13 +12,13 @@ Python 3.10+ 표준 라이브러리를 기반으로 동작하며, 선택적으�
 별도 외부 패키지 설치 없이 실행 가능하며, 로컬 `transformers`/`gradio` 환경 사용 시 해당 패키지를 활용할 수 있습니다.
 
 ## 4. 실행 방법
-```bash
-git clone <https://github.com/Mmisdnfuja/fire-law-bot.git>
-cd fire-law-bot
-python app.py
+1. 저장소 복제 및 폴더 이동
+   - `git clone [https://github.com/Mmisdnfuja/fire-law-bot.git](https://github.com/Mmisdnfuja/fire-law-bot.git)`
+   - `cd fire-law-bot`
+2. 프로그램 실행
+   - `python app.py`
 
 ## 5. 질문 예시
-
 프로그램(`python app.py`) 실행 후 아래와 같은 질문을 입력하여 법령 매칭 및 설명 출력을 테스트할 수 있습니다.
 
 ### NFTC 101 (소화기구 및 자동소화장치)
